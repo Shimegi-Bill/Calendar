@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技術支援 / Support — HKCalendar</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f8;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --sub: #636366;
+      --line: #e5e5ea;
+      --accent: #e4002b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --card: #1c1c1e;
+        --text: #f2f2f7;
+        --sub: #a1a1a6;
+        --line: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 26px;
+      margin: 0 0 6px;
+      color: var(--accent);
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--sub);
+      margin: 0;
+    }
+    nav {
+      margin: 14px 0 0;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      font-size: 14px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-top: 16px;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    h3 {
+      font-size: 15px;
+      margin: 16px 0 6px;
+    }
+    p, li {
+      font-size: 14.5px;
+      margin: 6px 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0;
+    }
+    a {
+      color: var(--accent);
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--sub);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>技術支援 / Support</h1>
+      <p class="meta">HKCalendar — 香港公眾假期、農曆及日常共享日曆</p>
+      <nav>
+        <a href="#zh">繁體中文</a>
+        <a href="#en">English</a>
+        <a href="./privacy.html">私隱政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section id="zh">
+      <h2>常見問題（繁體中文）</h2>
+
+      <h3>點樣新增、編輯或刪除行程？</h3>
+      <p>點擊右下角紅色「<strong>+</strong>」按鈕即可新增行程；點擊日曆格或底部行程列表入面嘅項目即可編輯或刪除（重複行程可揀只改單次、此後或全部）。</p>
+
+      <h3>點樣使用「記憶行程」快速加入？</h3>
+      <p>點擊右下角「<strong>記憶</strong>」打開記憶行程面板。面板只會顯示最近 3 個月內喺本 App 新增／使用過嘅行程，可<strong>左右滑動</strong>瀏覽或用搜尋框搵項目；找到後<strong>向上拖動</strong>或<strong>長按後拖到日期格</strong>即可快速加入。</p>
+
+      <h3>點樣同家人朋友一齊共享日曆？</h3>
+      <p>打開右上角「<strong>設定</strong>」→「共享日曆」→ 揀「雲端共享」，輸入你嘅顯示名稱後建立新房間，再透過邀請碼或 QR 碼俾對方加入，即可即時同步共享行程；亦支援透過 iCloud 共享檔交換資料。</p>
+
+      <h3>點樣喺 iPhone 系統日曆顯示行程？</h3>
+      <p>喺「設定」→「iPhone 日曆」開啟「輸出到 iPhone 日曆（只供顯示）」並揀選目標日曆，再按「立即輸出」。此功能為<strong>單向輸出</strong>（唔會將鬧鐘提示同步過去），喺其他日曆 App 嘅修改唔會改動本 App 行程；你亦可另行勾選要喺本 App 唯讀疊加顯示嘅其他日曆。</p>
+
+      <h3>提醒通知點樣設定有聲鬧鐘或靜音？</h3>
+      <p>喺編輯行程入面開啟提醒時間後，可選擇「<strong>有聲鬧鐘</strong>」（播放系統提示音）或「<strong>靜音提示</strong>」（只彈出橫幅通知）。請先確保 iPhone「設定」→「通知」已允許本 App 發送通知。</p>
+
+      <h3>點樣備份同還原資料？</h3>
+      <p>喺「設定」入面可匯出 JSON 備份檔案，或從舊備份檔案還原。</p>
+
+      <h3>需要進一步協助？</h3>
+      <p>如果遇到錯誤、功能建議或其他問題，請於 GitHub 提交回報：</p>
+      <a class="cta" href="https://github.com/Shimegi-Bill/Calendar/issues">前往 GitHub 技術支援</a>
+    </section>
+
+    <section id="en">
+      <h2>FAQ (English)</h2>
+
+      <h3>How do I add, edit, or delete events?</h3>
+      <p>Tap the red <strong>+</strong> button at the bottom right to create an event. Tap any event on the calendar or agenda list to edit or delete it (for repeating events, choose single occurrence, future occurrences, or all).</p>
+
+      <h3>How do I use Memory Events?</h3>
+      <p>Tap <strong>記憶 (Memory)</strong> near the bottom right to open the quick-add panel. It displays events created or used in this app within the recent 3 months. Swipe left/right to browse or search, then <strong>drag upward</strong> or <strong>long-press and drag</strong> onto any date cell to add a copy.</p>
+
+      <h3>How do I share a calendar with others?</h3>
+      <p>Open <strong>Settings</strong> → Shared Calendar → Cloud Sharing. Enter your display name to create a room and share the invite code or QR code so others can join and sync shared events in real time. iCloud Drive file sharing is also available.</p>
+
+      <h3>How does Apple Calendar export work?</h3>
+      <p>Go to <strong>Settings</strong> → iPhone Calendar, enable one-way export to a target calendar, and tap Export Now. Export is strictly <strong>one-way</strong> (no alarms/reminders are exported), so edits in external calendar apps never alter your events in HKCalendar. You can separately select other calendars to display read-only inside HKCalendar.</p>
+
+      <h3>How do I choose alarm sound vs silent reminders?</h3>
+      <p>Inside the event editor, after picking a reminder time, toggle between <strong>有聲鬧鐘 (Sound)</strong> and <strong>靜音提示 (Silent)</strong>. Make sure Notifications are enabled for this app in iPhone Settings.</p>
+
+      <h3>How do I back up and restore data?</h3>
+      <p>Use the JSON backup export and restore options inside Settings.</p>
+
+      <h3>Need more help?</h3>
+      <p>For bug reports, questions, or feature requests, please open an issue on GitHub:</p>
+      <a class="cta" href="https://github.com/Shimegi-Bill/Calendar/issues">Open GitHub Support</a>
+    </section>
+
+    <footer>
+      Developed by Bill Chiu &middot; HKCalendar &middot; <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
